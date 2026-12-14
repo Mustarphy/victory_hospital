@@ -2,7 +2,8 @@
 /** The official website address, used for canonical and social-sharing links. */
 export const siteUrl = 'https://victoryspecialisthospital.com'
 
-const fullAddress ='No. 6 Ajegunle Street, Oke-Sopin, Ijebu Igbo, Ogun State, Nigeria'
+// Official address as confirmed by the hospital. Shown on the site and used for Google Maps.
+const fullAddress = 'No 6 Ajegunle Street, Oke Sopen, Obada Station, Abattoir, Ijebu Igbo, Ogun State'
 
 export const hospital = {
   name: 'Victory Specialist Hospital',
@@ -13,10 +14,10 @@ export const hospital = {
   // Official establishment date (3 May 1991). Years of service are calculated from it.
   establishedOn: '1991-05-03',
   locality: 'Ijebu Igbo',
-  shortAddress: 'Oke-Sopin, Ijebu Igbo, Ogun State',
+  shortAddress: 'Oke Sopen, Ijebu Igbo, Ogun State',
   address: {
     full: fullAddress,
-    lines: ['No. 6 Ajegunle Street, Oke-Sopin', 'Ijebu Igbo, Ogun State, Nigeria'],
+    lines: ['No 6 Ajegunle Street, Oke Sopen', 'Obada Station, Abattoir', 'Ijebu Igbo, Ogun State'],
   },
   // Confirmed official hotline. Do not substitute another number.
   phone: {
@@ -30,9 +31,9 @@ export const hospital = {
   },
   hours: 'Open 24 hours daily, 7 days a week',
   directionsUrl: `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(fullAddress)}`,
-  // Google Maps embed URL for the verified hospital pin. Leave null until hospital management
-  // confirms the exact location; the map panel shows a placeholder until then.
-  mapEmbedUrl: null,
+  // Map on the Contact page, searched from the official address (no API key needed).
+  // Set to null to show the placeholder panel instead.
+  mapEmbedUrl: `https://maps.google.com/maps?q=${encodeURIComponent(fullAddress)}&z=16&output=embed`,
 }
 
 export const navLinks = [

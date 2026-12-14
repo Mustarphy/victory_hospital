@@ -31,7 +31,7 @@ export default function Contact() {
       <title>Contact Us &amp; Directions | Victory Specialist Hospital</title>
       <meta
         name="description"
-        content={`Contact Victory Specialist Hospital on ${hospital.phone.display}. Find our address in Oke-Sopin, Ijebu Igbo, Ogun State and get directions. Open 24 hours daily.`}
+        content={`Contact Victory Specialist Hospital on ${hospital.phone.display}. Find our address in Oke Sopen, Ijebu Igbo, Ogun State and get directions. Open 24 hours daily.`}
       />
 
       <PageHero
